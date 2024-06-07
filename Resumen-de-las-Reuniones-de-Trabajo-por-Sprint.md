@@ -97,3 +97,4 @@ Durante estas sesiones, se continuó con la limpieza de datos y se abordaron pro
 * Documentación Detallada: Nos comprometemos a mejorar la documentación de las acciones realizadas, incluyendo descripciones claras junto con el código correspondiente.
 * Comunicación Transparente: Continuaremos fomentando una comunicación abierta y transparente para abordar cualquier obstáculo de manera efectiva.
 
+
