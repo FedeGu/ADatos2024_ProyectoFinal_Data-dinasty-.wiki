@@ -41,9 +41,11 @@ Se identificaron áreas de mejora y posibles ajustes.
 **Lo que fue Bien:**
 * Colaboración del Equipo: Durante este sprint, el equipo demostró una excelente colaboración y comunicación, lo que nos permitió avanzar de manera eficiente en las tareas de limpieza de datos.
 * Resolución de Problemas: Identificamos y resolvimos rápidamente varios problemas de calidad de datos, como valores incorrectos y duplicados, lo que contribuyó a mejorar la integridad de nuestro dataset.
+
 **Lo que se Puede Mejorar:**
 * Gestión del Tiempo: Aunque logramos cumplir con la mayoría de las tareas planificadas, hubo ocasiones en las que podríamos haber optimizado mejor nuestro tiempo para abordar algunos problemas más complejos.
 * Documentación: La documentación de las acciones de limpieza de datos podría mejorarse para asegurar la reproducibilidad y comprensión de nuestro trabajo.
+
 **Acciones para el Próximo Sprint:**
 * Planificación Detallada: Vamos a dedicar más tiempo en la planificación para identificar posibles obstáculos y asignar tareas de manera más precisa.
 * Mejora de la Documentación: Nos comprometemos a mejorar la documentación de nuestras acciones de limpieza de datos para garantizar la transparencia y facilitar futuras colaboraciones.
