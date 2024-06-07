@@ -1,8 +1,8 @@
 ## Resumen de las Reuniones de Trabajo por Sprint
 
 ## Sprint 1
-Duración: 17/5/2024 - 24/5/2024
-Objetivos del Sprint: Realizar el análisis exploratorio inicial de los datos y establecer las bases para el modelado.
+* Duración: 17/5/2024 - 24/5/2024
+* Objetivos del Sprint: Realizar el análisis exploratorio inicial de los datos y establecer las bases para el modelado.
 
 ## Reuniones:
 ### Sprint Planning Meeting:
@@ -51,8 +51,8 @@ Se identificaron áreas de mejora y posibles ajustes.
 
 
 ## Sprint 2
-Duración: 3/06/2024 - 7/06/2024
-Objetivos del Sprint: Continuar con la limpieza de datos, realizar análisis avanzado y comenzar con la visualización de datos.
+* Duración: 3/06/2024 - 7/06/2024
+* Objetivos del Sprint: Continuar con la limpieza de datos, realizar análisis avanzado y comenzar con la visualización de datos.
 
 ## Reuniones:
 ### Sprint Planning Meeting:
