@@ -86,15 +86,15 @@ Durante estas sesiones, se continuó con la limpieza de datos y se abordaron pro
 **Identificación de áreas de mejora y ajustes necesarios.**
 
 ### Sprint Retrospective Meeting:
-**Lo que fue Bien:**
+**Lo que fue bien**
 * Avance en la Limpieza de Datos: Continuamos progresando en la limpieza de datos, abordando problemas específicos y mejorando la calidad de nuestro dataset.
 * Inicio del Análisis Avanzado: Comenzamos con el análisis avanzado de datos, lo que nos permitió obtener insights más profundos.
+
 **Lo que se Puede Mejorar:**
 * Gestión del Tiempo: Aún podemos mejorar en la gestión del tiempo para asegurarnos de cumplir con todas las tareas planificadas.
-* Detalles en la Documentación: La documentación de las acciones realizadas podría ser más detallada y actualizada.
+* Detalles en la Documentación: La documentación de las acciones realizadas podría ser más detallada para facilitar la comprensión y la colaboración.
+
 **Acciones para el Próximo Sprint:**
 * Mejora en la Planificación: Vamos a revisar y ajustar nuestra planificación para asegurarnos de asignar tiempo suficiente a cada tarea y evitar posibles retrasos.
 * Documentación Detallada: Nos comprometemos a mejorar la documentación de las acciones realizadas, incluyendo descripciones claras junto con el código correspondiente.
 * Comunicación Transparente: Continuaremos fomentando una comunicación abierta y transparente para abordar cualquier obstáculo de manera efectiva.
-
-
